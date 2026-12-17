@@ -44,14 +44,14 @@ Run vanuit VS Code:
 
 `python main.py`
 
-De mBot zou nu een stukje gereden moeten hebben.
+De mBot gaat nu een stukje rijden.
 
 ## Troubleshooting
 
 
 Zodra de venv is aangemaakt en geactiveerd, staat er (.venv) links voor de regel in hun terminal. Als je in VS Code op de Play-knop (▶) rechtsboven klikt om `main.py` te starten, let er dan op dat rechtsonder in de blauwe balk van VS Code ook .venv als Python-interpreter geselecteerd staat (anders gebruikt VS Code alsnog de globale Python zonder bleak).
 
-## What's next
+## Mogelijkheden mBot
 
 1. Sensoren (Input — de mBot "voelt" of "ziet" iets)
 
