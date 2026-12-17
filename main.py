@@ -3,7 +3,7 @@ from mbot_ble import MBotBLE
 
 async def main():
     bot = MBotBLE()
-    await bot.verbind()
+    await bot.connect()
 
     try:
         # --- VANAF HIER SCHRIJVEN STUDENTEN HUN CODE ---
@@ -15,16 +15,16 @@ async def main():
 
     finally:
         await bot.stop()                # Stoppen
-        await bot.sluit_af()
+        await bot.disconnect()
 
 async def turn(bot):
-    await bot.kleur(255, 0, 0)      # Zet lampjes op ROOD
-    await bot.rijd(-120, 120)       # Draai een rondje
+    await bot.set_color(255, 0, 0)  # Set lights to RED
+    await bot.drive(-120, 120)      # Turn around
     await asyncio.sleep(1)
 
 async def move(bot):
-    await bot.kleur(0, 255, 0)      # Zet lampjes op GROEN
-    await bot.rijd(100, 100)        # Rijd draadloos vooruit!
+    await bot.set_color(0, 255, 0)  # Set lights to GREEN
+    await bot.drive(100, 100)       # Drive forward
     await asyncio.sleep(1.5)
   
 
